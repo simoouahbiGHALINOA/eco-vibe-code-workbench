@@ -1,5 +1,7 @@
-# Xue Sun
+# ECO-SYS Vibe Code Workbench
 
-![ Xue Sun ](https://github.com/521xueweihan.png?size=200)
+**Domain:** AI-assisted engineering
 
-GitHub profile: https://github.com/521xueweihan
+**Project concept:** Explore developer-facing AI workflows, model integration boundaries, evaluation, and human review.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
