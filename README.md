@@ -1,2 +1,5 @@
-# Stars-521xueweihan
-GitHub Stars profile: Xue Sun (@521xueweihan)
+# Xue Sun
+
+![ Xue Sun ](https://github.com/521xueweihan.png?size=200)
+
+GitHub profile: https://github.com/521xueweihan
