@@ -56,3 +56,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-vibe-code-workbench) | [README](https://github.com/simoouahbiGHALINOA/eco-vibe-code-workbench#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-vibe-code-workbench/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Vibe Code Workbench** - Vibe Code Workbench is an ECO-SYS project concept for AI-assisted engineering, documented in a dedicated repository.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-vibe-code-workbench/](https://simoouahbighalinoa.github.io/eco-vibe-code-workbench/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
